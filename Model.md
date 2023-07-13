@@ -29,3 +29,9 @@ Additionally, we can export rows with this model by running
 ```py
 values: list[MySQLModel] = example_sql_table.query_values(export_model=MySQLModel)
 ```
+
+# Methods
+```py
+to_sql_table() -> SQLTable
+```
+Returns a SQLTable based on the fields which are specified in the model.
